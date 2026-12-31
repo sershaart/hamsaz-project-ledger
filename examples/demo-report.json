@@ -1,0 +1,82 @@
+{
+  "currency": "USD",
+  "eventCount": 5,
+  "operatingRevenue": 100000,
+  "operatingExpense": 20000,
+  "operatingNet": 80000,
+  "operatingPoolCash": 0,
+  "restrictedBalance": 380000,
+  "members": [
+    {
+      "memberId": "design",
+      "allocatedIncome": 60000,
+      "allocatedExpense": 10000,
+      "entitlement": 50000,
+      "operatingCustody": 100000,
+      "settlementDue": -50000,
+      "restrictedCustody": 10000
+    },
+    {
+      "memberId": "build",
+      "allocatedIncome": 40000,
+      "allocatedExpense": 10000,
+      "entitlement": 30000,
+      "operatingCustody": -20000,
+      "settlementDue": 50000,
+      "restrictedCustody": 0
+    }
+  ],
+  "projects": [
+    {
+      "projectId": "demo-project",
+      "operatingRevenue": 100000,
+      "operatingExpense": 20000,
+      "operatingNet": 80000,
+      "operatingPoolCash": 0,
+      "restrictedBalance": 380000,
+      "restrictedPoolCash": 370000,
+      "restrictedFunds": [
+        {
+          "fundId": "materials",
+          "received": 500000,
+          "spent": 120000,
+          "balance": 380000,
+          "holdings": [
+            {
+              "holder": "design",
+              "balance": 10000
+            },
+            {
+              "holder": "build",
+              "balance": 0
+            },
+            {
+              "holder": "$pool",
+              "balance": 370000
+            }
+          ]
+        }
+      ],
+      "members": [
+        {
+          "memberId": "design",
+          "allocatedIncome": 60000,
+          "allocatedExpense": 10000,
+          "entitlement": 50000,
+          "operatingCustody": 100000,
+          "settlementDue": -50000,
+          "restrictedCustody": 10000
+        },
+        {
+          "memberId": "build",
+          "allocatedIncome": 40000,
+          "allocatedExpense": 10000,
+          "entitlement": 30000,
+          "operatingCustody": -20000,
+          "settlementDue": 50000,
+          "restrictedCustody": 0
+        }
+      ]
+    }
+  ]
+}
