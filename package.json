@@ -1,0 +1,42 @@
+{
+  "name": "hamsaz-project-ledger",
+  "version": "0.1.0",
+  "description": "Cash-custody and partner-settlement engine with segregated client funds for project-based businesses.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "bin": {
+    "hamsaz-ledger": "./bin/hamsaz-ledger.mjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "example": "node bin/hamsaz-ledger.mjs examples/demo.json"
+  },
+  "keywords": [
+    "construction",
+    "project-accounting",
+    "partner-settlement",
+    "client-funds",
+    "cash-ledger"
+  ]
+}
