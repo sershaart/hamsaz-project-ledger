@@ -1,0 +1,14 @@
+{
+  "currency": "USD",
+  "members": ["design", "build"],
+  "projects": [
+    {"id":"demo-project", "revenueShares":{"design":6000,"build":4000}, "expenseShares":{"design":5000,"build":5000}}
+  ],
+  "events": [
+    {"id":"r01", "kind":"operating-income", "projectId":"demo-project", "amount":100000,"holder":"design"},
+    {"id":"e01", "kind":"operating-expense", "projectId":"demo-project", "amount":20000,"holder":"build"},
+    {"id":"c01", "kind":"restricted-receipt", "projectId":"demo-project", "amount":500000,"holder":"$pool","fundId":"materials"},
+    {"id":"c02", "kind":"restricted-payment", "projectId":"demo-project", "amount":120000,"holder":"$pool","fundId":"materials"},
+    {"id":"c03", "kind":"restricted-transfer", "projectId":"demo-project", "amount":10000,"from":"$pool","to":"design","fundId":"materials"}
+  ]
+}
